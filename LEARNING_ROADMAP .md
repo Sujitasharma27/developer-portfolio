@@ -292,3 +292,56 @@ I am interested in cybersecurity, ethical hacking, networking, Linux and compute
 ### My Long-Term Goal
 
 My long-term goal is to develop strong technical skills in cybersecurity, ethical hacking, networking, Linux and computer security. I want to gain practical knowledge, work on real-world cybersecurity projects, earn relevant certifications and build a successful career in the cybersecurity field.
+## My Personal Project Idea
+
+**Project Name: CyberSafe – Cybersecurity Awareness Platform**
+
+I want to develop a cybersecurity awareness website that helps students understand online safety and protect their digital information.
+
+**Main Features:**
+- Password safety awareness.
+- Phishing email identification examples.
+- Online privacy and security tips.
+- Cybersecurity quizzes.
+- Digital safety checklist.
+
+**Technologies:** HTML, CSS, JavaScript and Python.
+
+**Purpose:** To promote cybersecurity awareness among students through an interactive educational platform.
+
+---
+
+## My Three Monthly Learning Targets (Current Semester)
+
+**Month 1:**
+- Learn Python programming fundamentals.
+- Practise basic Python problems.
+- Understand basic computer science concepts.
+
+**Month 2:**
+- Learn basic Linux commands.
+- Understand Git and GitHub workflows.
+- Upload academic assignments to GitHub.
+
+**Month 3:**
+- Improve HTML and CSS skills.
+- Complete and document my CyberSafe project idea.
+- Practise Python programming regularly.
+
+---
+
+## My Mentor
+
+**Planned Mentor:** A faculty member from the Computer Science and Engineering department or a senior student with cybersecurity experience.
+
+**Mentorship Goals:**
+- Get guidance about cybersecurity career opportunities.
+- Improve programming and technical skills.
+- Understand networking and Linux fundamentals.
+- Receive guidance on projects, certifications and internships.
+
+---
+
+## My Career Objective
+
+My long-term objective is to become a skilled cybersecurity professional. I aim to gain practical knowledge of ethical hacking, networking, Linux and computer security, complete relevant certifications and build real-world projects before graduation.
