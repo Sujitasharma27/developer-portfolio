@@ -266,3 +266,29 @@ I aim to continuously improve my technical skills, complete practical projects, 
 ---
 
 **END OF LEARNING ROADMAP**
+## My Academic Profile
+
+**University:** K.R. Mangalam University
+
+**Course:** Bachelor of Technology (B.Tech)
+
+**Branch:** Computer Science and Engineering (CSE)
+
+**Current Semester:** Semester 1
+
+### My University Subjects
+1. Mathematics
+2. Physics
+3. CS Fundamentals
+4. Web Development
+5. Python Programming
+6. Design Thinking
+
+### My Specialisation
+**Cybersecurity (Track C)**
+
+I am interested in cybersecurity, ethical hacking, networking, Linux and computer security.
+
+### My Long-Term Goal
+
+My long-term goal is to develop strong technical skills in cybersecurity, ethical hacking, networking, Linux and computer security. I want to gain practical knowledge, work on real-world cybersecurity projects, earn relevant certifications and build a successful career in the cybersecurity field.
